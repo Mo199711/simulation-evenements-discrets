@@ -1,0 +1,4 @@
+niveau,tickets_par_heure,agents,occupation_theorique,attente_theorique_min
+1,6.5,2,0.542,
+2,2.45,2,0.638,
+3,0.475,1,0.78,368.2

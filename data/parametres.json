@@ -1,0 +1,15 @@
+{
+  "_commentaire": "Paramètres illustratifs (le projet d'origine ne fournissait pas de données). Temps en minutes ouvrées, taux d'arrivée en tickets par heure ouvrée.",
+  "sujets": [
+    {"nom": "Apogée", "taux_arrivee_h": 2.0, "duree_moyenne_min": [10, 30, 90], "p_escalade": [0.40, 0.20]},
+    {"nom": "Machine", "taux_arrivee_h": 3.0, "duree_moyenne_min": [10, 25, 60], "p_escalade": [0.30, 0.10]},
+    {"nom": "Réseau", "taux_arrivee_h": 1.5, "duree_moyenne_min": [10, 40, 120], "p_escalade": [0.50, 0.30]}
+  ],
+  "agents": [2, 2, 1],
+  "part_vip": 0.10,
+  "cv_service": 1.0,
+  "priorite_vip": true,
+  "duree_h": 2000,
+  "echauffement_h": 200,
+  "sla_h": 4
+}
